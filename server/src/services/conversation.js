@@ -374,8 +374,8 @@ export function questionFor(slot, lang = 'hi', { retry = false } = {}) {
 
 export function welcomeMessage(lang = 'hi') {
   return lang === 'en'
-    ? 'Namaste! I am Setu, your voice assistant for government schemes. I will ask a few simple questions, one at a time. You can speak in Hindi, Hinglish or your local language.'
-    : 'नमस्ते! मैं सेतु हूँ, सरकारी योजनाओं के लिए आपका आवाज़ सहायक। मैं एक-एक करके कुछ आसान सवाल पूछूँगा। आप हिंदी, हिंग्लिश या अपनी भाषा में बोल सकते हैं।';
+    ? 'Namaste! I am Setu, your voice assistant for government schemes. I will ask a few simple questions, one at a time. You can speak in Hindi, Hinglish or English.'
+    : 'नमस्ते! मैं सेतु हूँ, सरकारी योजनाओं के लिए आपका आवाज़ सहायक। मैं एक-एक करके कुछ आसान सवाल पूछूँगा। आप हिंदी, हिंग्लिश या अंग्रेज़ी में बोल सकते हैं।';
 }
 
 /**
