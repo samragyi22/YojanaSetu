@@ -1,0 +1,211 @@
+// Supported voice languages. UI strings are fully translated for Hindi and
+// English only.
+export const LANGUAGES = [
+  { code: 'hi', label: 'हिंदी', english: 'Hindi', bcp: 'hi-IN', tts: 'hi' },
+  { code: 'en', label: 'English', english: 'English', bcp: 'en-IN', tts: 'en' },
+];
+
+export const getLanguage = (code) => LANGUAGES.find((l) => l.code === code) || LANGUAGES[0];
+
+const strings = {
+  hi: {
+    'nav.howItWorks': 'यह कैसे काम करता है',
+    'nav.schemes': 'प्रमुख योजनाएँ',
+    'nav.about': 'हमारे बारे में',
+    'nav.help': 'सहायता',
+    'nav.privacy': 'गोपनीयता',
+    'nav.start': 'बोलना शुरू करें',
+
+    'hero.badge': 'आवाज़ से चलने वाला, भारत के लिए बनाया गया',
+    'hero.title': 'आपकी आवाज़, आपका हक़।',
+    'hero.subtitle': 'जिन सरकारी योजनाओं के आप हक़दार हैं, उन्हें सिर्फ़ बोलकर खोजिए।',
+    'hero.cta': 'बोलना शुरू करें',
+    'hero.secondary': 'देखें कैसे काम करता है',
+    'hero.trust1': 'हिंदी व अंग्रेज़ी भाषाएँ',
+    'hero.trust2': 'Wispr Flow आवाज़ पहचान',
+    'hero.trust3': 'निःशुल्क व सुरक्षित',
+    'hero.stat1': 'केंद्रीय योजनाएँ',
+    'hero.stat2': 'भाषाएँ',
+    'hero.stat3': 'एक सवाल, एक बार',
+
+    'how.title': 'तीन आसान कदम',
+    'how.subtitle': 'बात करना कितना आसान है, देखिए।',
+    'how.step1.title': 'बोलिए',
+    'how.step1.body': 'माइक्रोफ़ोन दबाइए और अपनी भाषा में बताइए — उम्र, गाँव, काम।',
+    'how.step2.title': 'खोजिए',
+    'how.step2.body': 'हम आपकी जानकारी के अनुसार पात्र योजनाएँ ढूँढते हैं और कारण बताते हैं।',
+    'how.step3.title': 'आवेदन कीजिए',
+    'how.step3.body': 'दस्तावेज़ों की सूची और आधिकारिक लिंक के साथ चरण-दर-चरण मार्गदर्शन।',
+
+    'featured.title': 'प्रमुख योजनाएँ',
+    'featured.subtitle': 'कुछ ऐसी योजनाएँ जिनके लिए आप पात्र हो सकते हैं।',
+    'featured.viewAll': 'सभी योजनाएँ देखें',
+    'featured.official': 'आधिकारिक पोर्टल',
+    'featured.department': 'विभाग',
+
+    'about.title': 'YojnaSetu के बारे में',
+    'about.body':
+      'YojnaSetu ग्रामीण भारत और छोटे शहरों के नागरिकों को उनके हक़ की कल्याणकारी योजनाएँ खोजने में मदद करता है — विशेष रूप से विधवाओं, वरिष्ठ नागरिकों, छोटे व सीमांत किसानों, दिहाड़ी मज़दूरों और कम आय वाले विद्यार्थियों को।',
+    'about.who': 'किसके लिए',
+    'about.who1': 'विधवाएँ एवं वरिष्ठ नागरिक',
+    'about.who2': 'छोटे एवं सीमांत किसान',
+    'about.who3': 'दिहाड़ी मज़दूर',
+    'about.who4': 'कम आय वाले विद्यार्थी',
+
+    'help.title': 'सहायता',
+    'help.q1': 'क्या यह उपयोग करने के लिए निःशुल्क है?',
+    'help.a1': 'हाँ, YojnaSetu पूरी तरह निःशुल्क है। हम कोई शुल्क नहीं लेते।',
+    'help.q2': 'माइक्रोफ़ोन काम नहीं कर रहा, तो क्या करें?',
+    'help.a2': 'आप हमेशा नीचे दिए टेक्स्ट बॉक्स में टाइप कर सकते हैं, या Wispr Flow डेस्कटॉप ऐप से बोलकर लिखवा सकते हैं।',
+    'help.q3': 'क्या मेरी जानकारी सुरक्षित है?',
+    'help.a3': 'हाँ। यह जानकारी सिर्फ़ योजनाएँ सुझाने के लिए उपयोग होती है और सुरक्षित रखी जाती है।',
+    'help.q4': 'क्या योजना की अंतिम स्वीकृति यहाँ होती है?',
+    'help.a4': 'नहीं। अंतिम पात्रता और स्वीकृति संबंधित सरकारी विभाग के पास होती है। हम केवल मार्गदर्शन देते हैं।',
+
+    'privacy.title': 'गोपनीयता',
+    'privacy.body':
+      'हम सिर्फ़ वह जानकारी लेते हैं जो योजनाएँ सुझाने के लिए आवश्यक है। इसे आपकी अनुमति के बिना किसी के साथ साझा नहीं किया जाता। आप कभी भी अपनी जानकारी मिटा सकते हैं।',
+
+    'footer.tagline': 'नागरिकों और सरकारी योजनाओं के बीच एक पुल।',
+    'footer.disclaimer':
+      'सूचना आधिकारिक सरकारी स्रोतों से संकलित है। अंतिम पात्रता एवं स्वीकृति संबंधित विभाग के पास है।',
+
+    'assistant.title': 'आवाज़ सहायक',
+    'assistant.listening': 'सुन रहा हूँ…',
+    'assistant.processing': 'समझ रहा हूँ…',
+    'assistant.speaking': 'बोल रहा हूँ…',
+    'assistant.ready': 'बोलने के लिए माइक दबाइए',
+    'assistant.transcript': 'आपकी बात',
+    'assistant.conversation': 'बातचीत',
+    'assistant.typeInstead': 'या यहाँ टाइप करें…',
+    'assistant.send': 'भेजें',
+    'assistant.stop': 'रोकें',
+    'assistant.repeat': 'दोहराएँ',
+    'assistant.restart': 'फिर से शुरू करें',
+    'assistant.mute': 'आवाज़ बंद',
+    'assistant.unmute': 'आवाज़ चालू',
+    'assistant.you': 'आप',
+    'assistant.setu': 'सेतु',
+
+    'dash.title': 'आपकी पात्र योजनाएँ',
+    'dash.subtitle': 'आपकी जानकारी के आधार पर सुझाई गई योजनाएँ।',
+    'dash.open': 'विस्तार देखें',
+    'dash.close': 'बंद करें',
+    'dash.why': 'आप क्यों पात्र हो सकते हैं',
+    'dash.benefits': 'लाभ',
+    'dash.eligibility': 'पात्रता',
+    'dash.documents': 'आवश्यक दस्तावेज़',
+    'dash.steps': 'आवेदन के चरण',
+    'dash.apply': 'आधिकारिक पोर्टल',
+    'dash.checklist': 'आपकी दस्तावेज़ चेकलिस्ट',
+    'dash.confirm': 'पुष्टि करें',
+    'dash.profile': 'आपकी जानकारी',
+    'dash.none': 'कोई योजना नहीं मिली',
+    'dash.noneBody': 'कृपया फिर से बोलकर अपनी जानकारी दें।',
+    'dash.backToChat': 'वापस बातचीत पर जाएँ',
+    'dash.confidence': 'मेल',
+  },
+  en: {
+    'nav.howItWorks': 'How it works',
+    'nav.schemes': 'Schemes',
+    'nav.about': 'About',
+    'nav.help': 'Help',
+    'nav.privacy': 'Privacy',
+    'nav.start': 'Start Talking',
+
+    'hero.badge': 'Voice-first, built for Bharat',
+    'hero.title': 'Aapki Awaaz, Aapka Haq.',
+    'hero.subtitle': 'Discover government schemes you deserve, simply by speaking.',
+    'hero.cta': 'Start Talking',
+    'hero.secondary': 'See how it works',
+    'hero.trust1': 'Hindi & English languages',
+    'hero.trust2': 'Wispr Flow voice recognition',
+    'hero.trust3': 'Free & secure',
+    'hero.stat1': 'Central schemes',
+    'hero.stat2': 'Languages',
+    'hero.stat3': 'One question at a time',
+
+    'how.title': 'Three simple steps',
+    'how.subtitle': 'See how easy a conversation can be.',
+    'how.step1.title': 'Speak',
+    'how.step1.body': 'Tap the microphone and tell us in your language — age, village, work.',
+    'how.step2.title': 'Discover',
+    'how.step2.body': 'We find the schemes you qualify for and explain exactly why.',
+    'how.step3.title': 'Apply',
+    'how.step3.body': 'A document checklist and step-by-step guidance with official links.',
+
+    'featured.title': 'Featured schemes',
+    'featured.subtitle': 'A few schemes you may be eligible for.',
+    'featured.viewAll': 'View all schemes',
+    'featured.official': 'Official portal',
+    'featured.department': 'Department',
+
+    'about.title': 'About YojnaSetu',
+    'about.body':
+      'YojnaSetu helps citizens in rural India and small towns find the welfare schemes they are entitled to — especially widows, elderly citizens, small and marginal farmers, daily-wage workers and students from low-income households.',
+    'about.who': 'Who it is for',
+    'about.who1': 'Widows & elderly citizens',
+    'about.who2': 'Small & marginal farmers',
+    'about.who3': 'Daily-wage workers',
+    'about.who4': 'Low-income students',
+
+    'help.title': 'Help',
+    'help.q1': 'Is it free to use?',
+    'help.a1': 'Yes, YojnaSetu is completely free. We never charge citizens.',
+    'help.q2': 'My microphone is not working. What can I do?',
+    'help.a2': 'You can always type in the text box below, or dictate using the Wispr Flow desktop app.',
+    'help.q3': 'Is my information safe?',
+    'help.a3': 'Yes. Your information is used only to suggest schemes and is stored securely.',
+    'help.q4': 'Does YojnaSetu approve my application?',
+    'help.a4': 'No. Final eligibility and approval rest with the concerned government department. We only guide you.',
+
+    'privacy.title': 'Privacy',
+    'privacy.body':
+      'We collect only the information needed to suggest schemes. It is never shared without your consent, and you can clear it at any time.',
+
+    'footer.tagline': 'A bridge between people and government schemes.',
+    'footer.disclaimer':
+      'Information is compiled from official government sources. Final eligibility and approval rest with the concerned department.',
+
+    'assistant.title': 'Voice assistant',
+    'assistant.listening': 'Listening…',
+    'assistant.processing': 'Understanding…',
+    'assistant.speaking': 'Speaking…',
+    'assistant.ready': 'Tap the mic to speak',
+    'assistant.transcript': 'You said',
+    'assistant.conversation': 'Conversation',
+    'assistant.typeInstead': 'Or type here…',
+    'assistant.send': 'Send',
+    'assistant.stop': 'Stop',
+    'assistant.repeat': 'Repeat',
+    'assistant.restart': 'Restart',
+    'assistant.mute': 'Mute',
+    'assistant.unmute': 'Unmute',
+    'assistant.you': 'You',
+    'assistant.setu': 'Setu',
+
+    'dash.title': 'Your eligible schemes',
+    'dash.subtitle': 'Schemes suggested from the details you shared.',
+    'dash.open': 'View details',
+    'dash.close': 'Close',
+    'dash.why': 'Why you may qualify',
+    'dash.benefits': 'Benefits',
+    'dash.eligibility': 'Eligibility',
+    'dash.documents': 'Required documents',
+    'dash.steps': 'How to apply',
+    'dash.apply': 'Official portal',
+    'dash.checklist': 'Your document checklist',
+    'dash.confirm': 'Confirm',
+    'dash.profile': 'Your details',
+    'dash.none': 'No schemes found',
+    'dash.noneBody': 'Please tell us your details again by speaking.',
+    'dash.backToChat': 'Back to conversation',
+    'dash.confidence': 'match',
+  },
+};
+
+export function makeT(lang) {
+  const table = strings[lang] || strings.en;
+  const fallback = strings.en;
+  return (key) => table[key] ?? fallback[key] ?? key;
+}

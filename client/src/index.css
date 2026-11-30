@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream-100 text-ink font-sans antialiased;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* Accessible focus ring across the app */
+*:focus-visible {
+  outline: 3px solid theme('colors.saffron.DEFAULT');
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-saffron text-white px-6 py-3 shadow-soft hover:bg-saffron-600 hover:shadow-card active:scale-[0.98];
+  }
+  .btn-navy {
+    @apply btn bg-ink text-white px-6 py-3 shadow-soft hover:bg-ink-700 active:scale-[0.98];
+  }
+  .btn-ghost {
+    @apply btn border border-ink-200 bg-white/70 text-ink px-5 py-2.5 hover:bg-white hover:border-ink-200;
+  }
+  .card {
+    @apply rounded-3xl bg-white border border-cream-300 shadow-card;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-medium;
+  }
+  .section {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .prose-hi {
+    font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+  }
+}
+
+/* Thin custom scrollbar */
+.scroll-slim::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scroll-slim::-webkit-scrollbar-thumb {
+  background: theme('colors.ink.200');
+  border-radius: 999px;
+}
+.scroll-slim::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

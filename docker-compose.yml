@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - CLIENT_ORIGIN=http://localhost:3000
+      # All integrations below are optional. Without them the app still runs
+      # using the in-memory store, rule-based AI engine, browser TTS, and
+      # browser speech-recognition fallback for voice input.
+      # - WISPR_FLOW_API_KEY=
+      # - AI_PROVIDER=none
+      # - TTS_PROVIDER=browser
+    restart: unless-stopped
