@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:138808,50:0f4c81,100:FF9933&height=210&section=header&text=YojanaSetu%20(%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%B8%E0%A5%87%E0%A4%A4%E0%A5%81)&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=A%20Bridge%20Between%20People%20and%20Government%20Schemes&descAlignY=60&descSize=18" width="100%" alt="YojanaSetu Animated Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:138808,50:0f4c81,100:FF9933&height=210&section=header&text=YojnaSetu%20(%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%B8%E0%A5%87%E0%A4%A4%E0%A5%81)&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=A%20Bridge%20Between%20People%20and%20Government%20Schemes&descAlignY=60&descSize=18" width="100%" alt="YojnaSetu Animated Banner" />
 
 <!-- Animated Typing Tagline -->
 <a href="https://yojanasetu-w1sn.onrender.com/">
@@ -83,7 +83,7 @@ docker compose down
 
 ## 🗣️ How It Works
 
-**YojanaSetu** is a voice-first, bilingual (**Hindi** & **English**) AI platform built for Bharat—helping rural citizens, farmers, widows, senior citizens, daily-wage workers, and low-income students discover central government welfare schemes simply by speaking.
+**YojnaSetu** is a voice-first, bilingual (**Hindi** & **English**) AI platform built for Bharat—helping rural citizens, farmers, widows, senior citizens, daily-wage workers, and low-income students discover central government welfare schemes simply by speaking.
 
 | Step | Action | What Happens |
 | :---: | :--- | :--- |
