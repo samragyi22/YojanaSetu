@@ -17,6 +17,8 @@
 
 <br />
 
+> **🏆 Hackathon Submission by Team Prayas** — built for the **Scaler × Wispr Flow: *India Runs on Voice* Hackathon**.
+
 ![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite_6-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
@@ -44,6 +46,38 @@
 > **API Health Endpoint:** **[https://yojanasetu-w1sn.onrender.com/api/health](https://yojanasetu-w1sn.onrender.com/api/health)**
 
 *Note: Hosted on Render's free tier — if the service has been idle for 15+ minutes, the initial request may take ~30–50 seconds to wake up.*
+
+---
+
+## 🏆 Hackathon Submission — Scaler × Wispr Flow: *India Runs on Voice*
+
+**Team:** Prayas
+
+This project is a submission for the **Scaler × Wispr Flow: *India Runs on Voice* Hackathon**. All submission requirements are satisfied:
+
+| # | Requirement | Status |
+| :---: | :--- | :--- |
+| 1 | GitHub repository is **public** | ✅ |
+| 2 | `docker-compose.yml` is present for one-command startup | ✅ |
+| 3 | App is exposed on **port 3000** (`ports: - "3000:3000"`) and renders the app (not a default server page) | ✅ |
+| 4 | App **starts and shows its main screen without any secret keys** (Wispr / AI / TTS all have in-browser or rule-based fallbacks) | ✅ |
+| 5 | `.env.example` with placeholder values is included; app runs with **no `.env` file** | ✅ |
+
+### ▶️ One-command run (Docker)
+
+From the project root:
+
+```bash
+docker compose up -d
+```
+
+Then open **http://localhost:3000** in your browser — the app starts in ~2 seconds with **no API keys required**.
+
+To stop it:
+
+```bash
+docker compose down
+```
 
 ---
 
@@ -190,7 +224,7 @@ See [`.env.example`](./.env.example) for the full list of provider-specific keys
 
 <div align="center">
 
-**Built with ❤️ for Bharat • [Try the Live App →](https://yojanasetu-w1sn.onrender.com/)**
+**Built with ❤️ for Bharat by Team Prayas • [Try the Live App →](https://yojanasetu-w1sn.onrender.com/)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9933,50:0f4c81,100:138808&height=100&section=footer" width="100%" alt="Footer Wave" />
 
