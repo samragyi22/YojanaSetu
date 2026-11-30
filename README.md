@@ -17,7 +17,7 @@
 
 <br />
 
-> **🏆 Hackathon Submission by Team Prayas** — built for the **Scaler × Wispr Flow: *India Runs on Voice* Hackathon**.
+> **🏆 Hackathon Submission by Team Prayas** — built for **Build Out Loud: a voice-first hackathon by Scaler and Wispr**.
 
 ![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite_6-646CFF?style=flat-square&logo=vite&logoColor=white)
@@ -49,11 +49,11 @@
 
 ---
 
-## 🏆 Hackathon Submission — Scaler × Wispr Flow: *India Runs on Voice*
+## 🏆 Hackathon Submission — Build Out Loud: a voice-first hackathon by Scaler and Wispr
 
 **Team:** Prayas
 
-This project is a submission for the **Scaler × Wispr Flow: *India Runs on Voice* Hackathon**. All submission requirements are satisfied:
+This project is a submission for **Build Out Loud: a voice-first hackathon by Scaler and Wispr**. All submission requirements are satisfied:
 
 | # | Requirement | Status |
 | :---: | :--- | :--- |
